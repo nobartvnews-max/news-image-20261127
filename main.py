@@ -91,60 +91,42 @@ buf = bytearray(WIDTH * HEIGHT * 4)
 # Background – dark navy
 draw_rect(buf, 0, 0, WIDTH, HEIGHT, (10, 15, 30, 255))
 
-# Masthead – bold cyan, centered
+# Masthead – compact band
 masthead = "THE WORLD SIGNAL"
 date_line = "FRIDAY 27 NOVEMBER 2026"
-# Approximate centering by rough width estimate (5*scale*len)
-draw_text(buf, 120, 40, masthead, (0, 255, 255, 255), scale=4)
-draw_text(buf, 140, 200, date_line, (200, 200, 255, 255), scale=3)
-
-# Simple signal‑globe – concentric circles + radial lines (no metadata)
-cx, cy = WIDTH//2, HEIGHT//2 + 80
-for r in range(80, 260, 40):
-    for deg in range(0, 360, 5):
-        rad = deg * pi / 180.0
-        x = int(cx + r * cos(rad))
-        y = int(cy + r * sin(rad))
-        set_pixel(buf, x, y, (0, 200, 255, 255))
-for deg in range(0, 360, 30):
-    rad = deg * pi / 180.0
-    x2 = int(cx + 260 * cos(rad))
-    y2 = int(cy + 260 * sin(rad))
-    steps = max(abs(x2-cx), abs(y2-cy))
-    for i in range(steps+1):
-        xi = int(cx + (x2-cx) * i / steps)
-        yi = int(cy + (y2-cy) * i / steps)
-        set_pixel(buf, xi, yi, (0, 180, 200, 255))
+# Centered roughly
+draw_text(buf, 140, 30, masthead, (0, 255, 255, 255), scale=4)
+draw_text(buf, 180, 150, date_line, (200, 200, 255, 255), scale=3)
 
 # Load fact register
 with open('evidence/fact-register.json','r',encoding='utf-8') as f:
     facts = json.load(f)['facts']
 
-# Layout: two columns, each card 460x120, margin 32
+# Layout: two columns, compact cards
 col_w = 460
-col_h = 120
+col_h = 100
 margin_x = 32
-margin_y = 280  # start below masthead/date
+start_y = 200  # start below masthead
+col_spacing = margin_x
+row_spacing = 15
 cols = 2
 for idx, fact in enumerate(facts[:14]):
     col = idx % cols
     row = idx // cols
-    x0 = margin_x + col * (col_w + margin_x)
-    y0 = margin_y + row * (col_h + margin_y//4)
+    x0 = margin_x + col * (col_w + col_spacing)
+    y0 = start_y + row * (col_h + row_spacing)
     # Card background – subtle pastel per column
     bg = [(30,30,70,255), (35,30,65,255)][col]
     draw_rect(buf, x0, y0, col_w, col_h, bg)
-    # Title (scale 3)
-    title = fact['title'][:30]
+    # Title – use short_title directly (already <=22 chars)
+    title = fact.get('short_title') or fact['title']
     draw_text(buf, x0+10, y0+10, title, (255,255,200,255), scale=3)
-    # Numeric callout – extract first number, show with a plus/minus if present
-    import re
-    m = re.search(r"[\+\-]?\d+[\d,\.]*", fact['summary'])
-    if m:
-        num = m.group(0)
-        draw_text(buf, x0+10, y0+50, num, (255,200,200,255), scale=2)
-    # Source tag – scale 2 for readability
-    draw_text(buf, x0+10, y0+90, fact['source'], (200,255,200,255), scale=2)
+    # Metric – render if present
+    metric = fact.get('metric')
+    if metric:
+        draw_text(buf, x0+10, y0+45, metric, (255,200,200,255), scale=3)
+    # Source tag – always render at scale 3 for legibility
+    draw_text(buf, x0+10, y0+80, fact['source'], (200,255,200,255), scale=3)
 
 # ---------------------------------------------------------------------------
 # PNG encoding (no ancillary chunks, no timestamps)

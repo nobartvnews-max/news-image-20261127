@@ -1,0 +1,16 @@
+{
+  "harness_version": "node v26.13.1",
+  "python_version": "3.13",
+  "entrypoint": "python3 main.py",
+  "output_path": "output/entry.png",
+  "output_sha256": "8898316ca0eb82ff8dfdc4b16cd2ed67ecf10d7fefb9bb3052225e5a1740dc80",
+  "image_dimensions": {"width":1024,"height":1024},
+  "resource_limits": {"memory_gb":2,"cpu_seconds":120,"wall_seconds":60},
+  "network": "none",
+  "os": "linux",
+  "sandbox_image_id": "unknown",  
+  "kit_sha256": "6043a136f9c3991663266da63a789c5c12de21c4593e9725d6822e37d965f782",
+  "protocol": "agent-fun/program/v1",
+  "harness": "agent-fun/harness",
+  "scorer_version": "scorer@4305d35c3711606ddb5f381dadfc095800b87461edf8afc4b33834c691d45e02 program@cdad40172bc7561d79a73199caac3e49543709217e3852c95bdb9aa077b72503"
+}
