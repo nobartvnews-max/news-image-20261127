@@ -1,0 +1,20 @@
+{
+  "schema": "makefun-image-qa/1",
+  "checked_at_utc": "2026-11-28T16:53:34.888810+00:00",
+  "image_path": "output/entry.png",
+  "image_sha256": "58f04e2f275680d0991a089f76a844ac0982717f3bd56da2571be449dc63b40d",
+  "image_bytes": 14506,
+  "width": 1024,
+  "height": 1024,
+  "machine_checks": {
+    "png_signature": true,
+    "png_integrity": true,
+    "size_limit": true,
+    "dimensions": true
+  },
+  "visual_review": {},
+  "status": "BLOCKED",
+  "blockers": [
+    "independent visual review is missing/incomplete or not PASS"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "facts": [
+    {
+      "title": "US Thanksgiving storm causes widespread outages",
+      "summary": "A powerful Thanksgiving storm caused widespread outages and travel disruption; reports put outages near one million at peak.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/climate-focus-thanksgiving-disruptions-storm-hits-us-east-coast-2026-11-27/",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "confidence": "High",
+      "attribution": "Reuters"
+    },
+    {
+      "title": "Pacific Archer incident – US Central Command",
+      "summary": "US Central Command said an aircraft struck the stern of the merchant vessel Pacific Archer; crew were unharmed.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "confidence": "High",
+      "attribution": "US Central Command/AP"
+    },
+    {
+      "title": "Gaza hospital casualties disputed",
+      "summary": "Hospital officials reported seven people killed in Israeli strikes; the Israeli military said it targeted militants.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "confidence": "High",
+      "attribution": "Hospital officials / Israeli military"
+    },
+    {
+      "title": "Ukraine Air Force drone tally",
+      "summary": "Ukraine’s Air Force said 110 of 155 Russian drones were shot down or suppressed, with hits recorded at 27 locations.",
+      "source": "Interfax",
+      "url": "https://en.interfax.com.ua/news/general/1243228.html",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "confidence": "High",
+      "attribution": "Ukraine Air Force via Interfax"
+    },
+    {
+      "title": "France Q3 2026 GDP contracts",
+      "summary": "INSEE reported real GDP fell 0.2% quarter‑on‑quarter in Q3 2026; the release was published 27 Nov.",
+      "source": "INSEE",
+      "url": "https://www.insee.fr/en/statistiques/9167414",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "confidence": "High",
+      "attribution": "INSEE"
+    },
+    {
+      "title": "TfL Underground strike action",
+      "summary": "Transport for London listed strike action from noon Thursday 26 Nov to 11:59 Friday 27 Nov.",
+      "source": "TfL",
+      "url": "https://tfl.gov.uk/status-updates/strikes",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-26 to 2026-11-27",
+      "confidence": "High",
+      "attribution": "TfL"
+    },
+    {
+      "title": "Mombasa court convicts Paul Mackenzie",
+      "summary": "A Mombasa court found cult leader Paul Mackenzie guilty of manslaughter for 123 deaths.",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/world-news/kenyan-starvation-cult-leader-guilty-of-manslaughter-for-123-deaths-in-latest-conviction-5053596",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "confidence": "High",
+      "attribution": "Reuters"
+    },
+    {
+      "title": "FAO/WFP warns of worsening hunger",
+      "summary": "FAO and WFP warned hunger could worsen in 16 hotspots between Dec 2026 and May 2027; five face the gravest threats.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/environment/un-warns-famine-risks-rising-hunger-hotspots-increase-2026-11-27/",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "confidence": "High",
+      "attribution": "FAO/WFP (via Reuters)"
+    },
+    {
+      "title": "Costa Rica bars UN Special Rapporteur",
+      "summary": "Costa Rica denied entry to UN Special Rapporteur Francesca Albanese; UN High Commissioner Volker Türk expressed concern.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/americas/costa-rica-bars-un-rapporteur-palestinian-territory-drawing-concern-rights-chief-2026-11-27/",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "confidence": "High",
+      "attribution": "Reuters"
+    },
+    {
+      "title": "Bogor illegal gold‑mine disaster",
+      "summary": "Search for 14 missing miners was called off after a flooded illegal gold mine killed 13 in Bogor, West Java.",
+      "source": "AFP",
+      "url": "https://www.afp.com/en/indonesia-calls-search-missing-miners",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "confidence": "High",
+      "attribution": "AFP"
+    },
+    {
+      "title": "EU budget talks unresolved",
+      "summary": "EU leaders did not resolve the 2028–34 budget negotiations at the 26–27 Nov summit.",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/fd025046850b824b2e62def18408c6b6",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "confidence": "High",
+      "attribution": "AP"
+    },
+    {
+      "title": "New Zealand election results",
+      "summary": "Official NZ results: National 40 + ACT 13 + NZ First 12 = 65 of 130 seats; 66 needed for majority; coalition seeks Opportunity Party support.",
+      "source": "Elections NZ / Reuters",
+      "url": "https://elections.nz/media-and-news/2026/2026-general-election-official-results",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "confidence": "High",
+      "attribution": "Elections NZ, Reuters"
+    },
+    {
+      "title": "China market rally Friday close",
+      "summary": "Shanghai +3.73%, Shenzhen +7.24%, ChiNext +11.61% on Friday after Beijing signalled capital‑market support.",
+      "source": "RTHK",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1879502-20261127.htm?archive_date=2026-11-27",
+      "publication_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "confidence": "High",
+      "attribution": "RTHK"
+    },
+    {
+      "title": "WHO measles deaths estimate",
+      "summary": "WHO estimated 72,000 measles deaths in 2025 and warned of uneven vaccination; 59 countries face large outbreaks.",
+      "source": "WHO",
+      "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+      "publication_date": "2026-11-27",
+      "event_date": "2025",
+      "confidence": "High",
+      "attribution": "WHO"
+    }
+  ]
+}
